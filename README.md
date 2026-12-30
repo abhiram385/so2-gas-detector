@@ -83,7 +83,7 @@ Where:
 ## Setup
 
 1. Wire circuit per diagram above
-2. Open `so2_gas_detector.ino` in Arduino IDE
+2. Open `firmware/so2_gas_detector/so2_gas_detector.ino` in Arduino IDE
 3. Upload to Arduino Uno
 4. Allow 60 seconds warm-up for MQ-135 to stabilise
 5. Open Serial Monitor at 9600 baud for debug output
